@@ -1236,7 +1236,7 @@ export default function LandingPage() {
                     </li>
                   ))}
                 </ul>
-                <Link href="/pricing">
+                <Link href={APP_URL + "/pricing?plan=STARTER&interval=monthly"}>
                   <Button className="w-full font-semibold cursor-pointer">
                     Choisir Starter
                     <ArrowRight className="w-5 h-5 ml-2" />
@@ -1311,7 +1311,7 @@ export default function LandingPage() {
                     </li>
                   ))}
                 </ul>
-                <Link href="/pricing">
+                <Link href={APP_URL + "/pricing?plan=PRO&interval=monthly"}>
                   <Button
                     variant="outline"
                     className="w-full font-semibold cursor-pointer"
