@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import LandingPage from "./_landing";
 
 export const metadata: Metadata = {
-  title: "AutoBail — Logiciel de gestion locative pour bailleurs",
+  title: "AutoBail — Gérez votre parc locatif comme une entreprise",
   description:
-    "Gérez vos locations sans agence : baux, quittances, état des lieux et révision IRL en quelques clics. Essai gratuit 14 jours sans carte bancaire.",
+    "AutoBail centralise vos biens, loyers, baux et travaux dans un tableau de bord unique. 1 bien gratuit à vie, sans carte bancaire.",
   openGraph: {
-    title: "AutoBail — Logiciel de gestion locative pour bailleurs",
+    title: "AutoBail — Gérez votre parc locatif comme une entreprise",
     description:
-      "Gérez vos locations sans agence : baux, quittances, état des lieux et révision IRL en quelques clics. Essai gratuit 14 jours sans carte bancaire.",
+      "AutoBail centralise vos biens, loyers, baux et travaux dans un tableau de bord unique. 1 bien gratuit à vie, sans carte bancaire.",
     url: "/",
     siteName: "AutoBail",
     locale: "fr_FR",
@@ -16,9 +16,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AutoBail — Logiciel de gestion locative pour bailleurs",
+    title: "AutoBail — Gérez votre parc locatif comme une entreprise",
     description:
-      "Gérez vos locations sans agence : baux, quittances, état des lieux et révision IRL en quelques clics. Essai gratuit 14 jours sans carte bancaire.",
+      "AutoBail centralise vos biens, loyers, baux et travaux dans un tableau de bord unique. 1 bien gratuit à vie, sans carte bancaire.",
   },
 };
 
